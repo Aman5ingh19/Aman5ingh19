@@ -32,7 +32,7 @@
 
 ## About Me
 
-I'm **Aman Singh**, a Computer Science student  at **K.R. Mangalam University**, graduating in 2027. I enjoy engineering reliable, scalable applications that combine modern web technologies, intelligent automation, and practical problem-solving.
+I'm **Aman Singh**, a Computer Science student at **K.R. Mangalam University**, graduating in 2027. I enjoy engineering reliable, scalable applications that combine modern web technologies, intelligent automation, and practical problem-solving.
 
 My approach to software development goes beyond writing code. I focus on understanding the problem, designing maintainable architectures, building intuitive user experiences, and delivering solutions that are secure, efficient, and useful.
 
@@ -77,6 +77,17 @@ Technologies I use in my projects and tools I am actively exploring.
 <img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,postgres,mongodb,supabase,redis,firebase,prisma&theme=dark" alt="Node.js, Express, Django, FastAPI, PostgreSQL, MongoDB, Supabase, Redis, Firebase, Prisma"/>
 </p>
 
+### AI & LLM Engineering
+
+<p>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/RAG-6D28D9?style=flat-square&logoColor=white" alt="RAG"/>
+<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
+<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logoColor=white" alt="Groq"/>
+<img src="https://img.shields.io/badge/OpenRouter-6467F2?style=flat-square&logoColor=white" alt="OpenRouter"/>
+</p>
+
 ### Cloud, DevOps & Tooling
 
 <p>
@@ -101,7 +112,7 @@ Technologies I use in my projects and tools I am actively exploring.
 A selection of projects demonstrating my work across full-stack development, AI integration, backend engineering, and distributed systems.
 
 <details open>
-<summary><b>01. FixIt — Distributed Service Booking & Repair Platform</b></summary>
+<summary><b>01. FixIt — AI-Powered Distributed Service Booking & Repair Platform</b></summary>
 
 <br/>
 
@@ -114,31 +125,35 @@ A selection of projects demonstrating my work across full-stack development, AI 
 
 **Overview**
 
-FixIt is a full-stack service booking and repair platform designed to connect customers with technicians across categories such as electrical work, plumbing, HVAC, carpentry, electronics, and home appliances.
+FixIt is a production-grade PERN Service Booking & Repair Platform designed to connect customers with technicians across electrical work, plumbing, HVAC, carpentry, electronics, and home appliances.
 
-The application focuses on reliable booking workflows, real-time communication, and asynchronous event processing while providing a structured experience for customers and service providers.
+The platform combines Agentic AI assistance, real-time communication, payment integration, and event-driven processing to deliver an intelligent and reliable service management experience.
 
 | Dimension | Implementation |
 |:---|:---|
-| **Stack** | React, Node.js, Express.js, PostgreSQL, Prisma, Redis, Socket.IO |
-| **Scale** | Modular full-stack architecture with asynchronous event processing |
-| **Performance** | Redis caching, pagination, optimized API workflows, and real-time updates |
-| **Security** | JWT authentication, OAuth 2.0/OIDC, validation, and secure payment workflow design |
-| **Impact** | Streamlines service discovery, booking, job tracking, and technician communication |
-| **Repository** | https://github.com/Aman5ingh19/FixIt |
+| **Stack** | React, Node.js, Express.js, PostgreSQL, Prisma ORM |
+| **AI Integration** | Agentic AI assistant for intelligent user guidance and application assistance |
+| **Distributed Systems** | Apache Kafka, RabbitMQ, Redis, Socket.IO |
+| **Automation** | n8n workflow automation |
+| **Media & Payments** | Cloudinary, Razorpay |
+| **DevOps** | Docker, CI/CD, Kubernetes |
+| **Security** | JWT authentication, OAuth 2.0/OIDC, validation, and secure API workflows |
+| **Repository** | [Aman5ingh19/FixIt](https://github.com/Aman5ingh19/FixIt) |
 
 **Engineering Highlights**
 
-- Built customer and technician workflows for service requests, job management, and booking updates.
-- Integrated Socket.IO for real-time communication and status updates.
-- Implemented event-driven processing using Apache Kafka and RabbitMQ.
-- Explored reliable message handling through retries and Dead Letter Queues (DLQ).
-- Integrated Redis for caching and improved data access efficiency.
-- Implemented authentication and authorization workflows.
-- Integrated Razorpay Test Mode for payment workflow development.
-- Used Docker, Kubernetes, and GitHub Actions in the deployment workflow.
+- Built customer and technician workflows for service requests, bookings, job management, and service tracking.
+- Integrated an Agentic AI assistant (Ask Anything) to help users understand and navigate application features through intelligent assistance.
+- Implemented Socket.IO for real-time communication and booking status updates.
+- Integrated Apache Kafka and RabbitMQ for asynchronous and event-driven processing.
+- Used Redis for caching and improved data access efficiency.
+- Integrated Cloudinary for image and media management.
+- Implemented Razorpay payment integration.
+- Automated workflows using n8n.
+- Implemented authentication and authorization workflows using JWT and OAuth 2.0/OIDC.
+- Containerized the application using Docker and implemented CI/CD and Kubernetes-based deployment workflows.
 
-**Core Engineering Focus:** Event-driven architecture, real-time systems, API design, authentication, and distributed application workflows.
+**Core Engineering Focus:** Agentic AI, event-driven architecture, distributed systems, real-time communication, backend engineering, and cloud-native application development.
 
 </details>
 
@@ -156,30 +171,33 @@ The application focuses on reliable booking workflows, real-time communication, 
 
 **Overview**
 
-MailGenius is an AI-powered email assistant designed to simplify professional communication through intelligent reply generation, draft improvement, grammar correction, and tone analysis.
+MailGenius is an AI-powered email assistant designed to simplify professional communication through intelligent email generation, reply suggestions, draft improvement, grammar correction, and tone analysis.
 
-The platform combines multiple LLM providers with a retrieval-augmented generation architecture to support flexible AI workflows and contextual email assistance.
+The platform integrates multiple LLM providers with LangChain, LangGraph, and Retrieval-Augmented Generation (RAG) to support structured AI workflows, contextual retrieval, and intelligent email assistance.
 
 | Dimension | Implementation |
 |:---|:---|
-| **Stack** | Next.js, React, Supabase, PostgreSQL, pgvector, Gemini, Groq, OpenRouter |
-| **Scale** | Multi-provider AI architecture with modular generation and retrieval workflows |
+| **Stack** | Next.js, React, Supabase, PostgreSQL, pgvector |
+| **AI Models** | Gemini, Groq, OpenRouter |
+| **AI Frameworks** | LangChain, LangGraph |
+| **AI Architecture** | RAG, LLM orchestration, and structured AI workflows |
 | **Performance** | Provider fallback, semantic retrieval, and Redis-based rate limiting |
 | **Security** | Authentication, controlled API access, and rate-limited AI requests |
-| **Impact** | Simplifies email drafting and improves professional communication workflows |
+| **Notifications** | Firebase Cloud Messaging (FCM) |
 | **Repository** | [Aman5ingh19/MailGenius](https://github.com/Aman5ingh19/MailGenius---AI-Email-Assistant) |
 
 **Engineering Highlights**
 
-- Developed AI-assisted email generation, reply improvement, and tone analysis.
-- Integrated Gemini, Groq, and OpenRouter with automatic provider fallback.
+- Developed AI-assisted email generation, reply improvement, grammar correction, and tone analysis.
+- Integrated Gemini, Groq, and OpenRouter for multi-provider LLM capabilities.
+- Implemented LangChain for LLM integration and reusable AI components.
+- Integrated LangGraph for structured, stateful, multi-step AI workflows.
 - Implemented RAG-based semantic retrieval using Supabase pgvector.
 - Used PostgreSQL for structured application data and vector-based retrieval.
-- Integrated authentication and Redis-based rate limiting.
-- Added Firebase Cloud Messaging for push notification workflows.
-- Containerized the application using Docker.
+- Integrated Redis-based rate limiting for controlled AI API usage.
+- Implemented authentication and Firebase Cloud Messaging for push notification workflows.
 
-**Core Engineering Focus:** LLM orchestration, RAG, vector databases, fallback architecture, and AI-powered product engineering.
+**Core Engineering Focus:** LLM orchestration, LangChain, LangGraph, RAG, vector databases, multi-provider AI architecture, and intelligent application development.
 
 </details>
 
@@ -208,7 +226,7 @@ Built with React and Django, the platform combines structured backend services w
 | **Performance** | Redis caching and structured API communication |
 | **Security** | Clerk authentication, controlled access, and backend validation |
 | **Impact** | Simplifies employee record management, attendance, and HR operations |
-| **Repository** | https://github.com/Aman5ingh19/HRMS-LITE |
+| **Repository** | [Aman5ingh19/HRMS-LITE](https://github.com/Aman5ingh19/HRMS-LITE) |
 
 **Engineering Highlights**
 
@@ -270,7 +288,8 @@ Completed a full-stack development internship through the IBM Partnership Progra
   <img src="https://img.shields.io/badge/Research%20Publication-Phishing%20Detection%20in%20Email%20using%20Deep%20Learning-6D28D9?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Research Publication"/>
 </a>
 
-**[Phishing Detection in Email using Deep Learning](https://github.com/Aman5ingh19/Phishing-Detection-in-Email-using-deep-learning)**  
+**[Phishing Detection in Email using Deep Learning](https://github.com/Aman5ingh19/Phishing-Detection-in-Email-using-deep-learning)**
+
 *International Journal of Modern Science and Research Technology (IJMSRT) — 2025*
 
 <br/><br/>
@@ -279,7 +298,8 @@ Completed a full-stack development internship through the IBM Partnership Progra
   <img src="https://img.shields.io/badge/Infosys%20Springboard-Database%20and%20SQL-4F46E5?style=for-the-badge&logo=databricks&logoColor=white" alt="Database and SQL — Infosys Springboard"/>
 </a>
 
-**Database and SQL — Infosys Springboard**  
+**Database and SQL — Infosys Springboard**
+
 *April 2025*
 
 <br/><br/>
@@ -288,10 +308,9 @@ Completed a full-stack development internship through the IBM Partnership Progra
   <img src="https://img.shields.io/badge/IBM%20Cognitive%20Class-NoSQL%20and%20DBaaS%20101-6D28D9?style=for-the-badge&logo=ibm&logoColor=white" alt="NoSQL and DBaaS 101 — IBM Cognitive Class"/>
 </a>
 
-**NoSQL and DBaaS 101 — IBM / Cognitive Class**  
-*July 2025*
+**NoSQL and DBaaS 101 — IBM / Cognitive Class**
 
-</div>
+*July 2025*
 
 </div>
 
@@ -328,13 +347,12 @@ Completed a full-stack development internship through the IBM Partnership Progra
 | **Project Building** | Developing and maintaining full-stack applications. |
 | **Continuous Learning** | Practicing DSA, backend engineering, and DevOps. |
 | **Research** | Published research in email phishing detection. |
-| **AI Engineering** | Exploring LLM integration, RAG, and semantic retrieval. |
+| **AI Engineering** | Implementing Agentic AI, LangChain, LangGraph, LLM integration, and RAG. |
 | **Distributed Systems** | Building projects with event-driven workflows and messaging systems. |
 
 </div>
 
 ---
-
 
 ## Contribution Snake
 
@@ -363,12 +381,14 @@ learning:
   - Software Testing Practices
 
 building:
-  - FixIt: Distributed Service Booking Platform
-  - MailGenius: AI-Powered Email Assistant
+  - FixIt: Agentic AI & Distributed Service Booking Platform
+  - MailGenius: LangChain & LangGraph Powered AI Email Assistant
   - HRMS Lite: Human Resource Management System
 
 exploring:
-  - AI Engineering and RAG
+  - Agentic AI and LLM Engineering
+  - LangChain and LangGraph
+  - Retrieval-Augmented Generation (RAG)
   - Distributed Systems
   - Event-Driven Architecture
   - Cloud-Native Development
@@ -405,8 +425,6 @@ I'm always open to meaningful conversations, technical collaboration, and opport
 
 <br/><br/>
 
-
-
 </div>
 
 ---
@@ -418,6 +436,5 @@ I'm always open to meaningful conversations, technical collaboration, and opport
 <br/>
 
 <sub>Designed with purpose. Built with curiosity. Driven by engineering.</sub>
-
 
 </div>
